@@ -5,7 +5,7 @@
 </a>
 
 <a href="https://github.com/salouaulk3">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=C2415D&center=true&vCenter=true&width=600&height=45&lines=Full-Stack+%26+Mobile+Developer;Turning+ideas+into+useful+products;React+%7C+TypeScript+%7C+Node.js" alt="Animated developer introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=C2415D&center=true&vCenter=true&width=650&height=45&lines=Full-Stack+%26+Mobile+Developer;React+Native+%7C+React+%7C+Node.js;Building+practical+products+for+real+needs" alt="Animated developer introduction" />
 </a>
 
 <p>
@@ -15,40 +15,31 @@
 
 </div>
 
-## 👋 About me
+## About me
 
-I’m a **full-stack and mobile developer** who enjoys building approachable digital products for real-world needs.
+I'm a full-stack and mobile developer based in Morocco. I turn everyday problems into useful, practical products using modern web and mobile technologies.
 
-- 📱 Mobile: React Native, Expo, TypeScript
-- 🌐 Web: React, JavaScript, Vite, Tailwind CSS
-- ⚙️ Backend: Node.js, Express, REST APIs, MySQL
+- **Mobile:** React Native, Expo, and TypeScript
+- **Web:** React, Vite, JavaScript, and Tailwind CSS
+- **Backend:** Node.js, Express, REST APIs, and MySQL
+- **Interested in:** Product design, e-commerce, fintech, and 3D experiences
 
-## 🚀 Things I’m building
+## Featured projects
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🛍️ HANOT+</h3>
-      <p>Digital shop management and customer credit tracking.</p>
-      <a href="https://github.com/salouaulk3/Hanout-Plus"><img src="https://img.shields.io/badge/Explore-7F1D3A?style=flat-square&logo=github&logoColor=white" alt="Explore HANOT+" /></a><br/><br/>
-      <sub>React Native · Expo · TypeScript</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h3>🖥️ Atlas Hardware</h3>
-      <p>A responsive storefront for computer components.</p>
-      <a href="https://github.com/salouaulk3/atlas-hardware-maroc"><img src="https://img.shields.io/badge/Explore-C2415D?style=flat-square&logo=github&logoColor=white" alt="Explore Atlas Hardware" /></a><br/><br/>
-      <sub>React · Vite · Tailwind CSS</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h3>📦 Gestion de Stock</h3>
-      <p>A simple project for organizing inventory and stock movements.</p>
-      <a href="https://github.com/salouaulk3/gestion-de-stock"><img src="https://img.shields.io/badge/Explore-A65A62?style=flat-square&logo=github&logoColor=white" alt="Explore Gestion de Stock" /></a><br/><br/>
-      <sub>JavaScript · HTML · CSS</sub>
-    </td>
-  </tr>
-</table>
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**HANOT+**](https://github.com/salouaulk3/Hanout-Plus) | Digital shop management and customer credit tracking for local merchants | React Native, Expo, TypeScript, Node.js, Express, MySQL |
+| [**Atlas Hardware**](https://github.com/salouaulk3/atlas-hardware-maroc) | Responsive e-commerce storefront for computer components | React, Vite, JavaScript, Tailwind CSS |
+| [**Joy Escape**](https://joy-escape.vercel.app) | 3D coastal travel and experience agency website | Next.js, TypeScript, GSAP, Tailwind CSS |
+| [**Gestion de Stock**](https://github.com/salouaulk3/gestion-de-stock) | Inventory and stock movement management project | Python, HTML, CSS |
 
-## 🧰 Tools I use
+<p>
+  <a href="https://github.com/salouaulk3/Hanout-Plus">View HANOT+ <img src="https://img.shields.io/github/stars/salouaulk3/Hanout-Plus?style=flat-square&logo=github&color=7F1D3A" alt="HANOT+ stars" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/salouaulk3/atlas-hardware-maroc">View Atlas Hardware <img src="https://img.shields.io/github/stars/salouaulk3/atlas-hardware-maroc?style=flat-square&logo=github&color=C2415D" alt="Atlas Hardware stars" /></a>
+</p>
+
+## Tools
 
 <div align="center">
 
@@ -56,7 +47,7 @@ I’m a **full-stack and mobile developer** who enjoys building approachable dig
 
 </div>
 
-## 📊 GitHub at a glance
+## GitHub at a glance
 
 <div align="center">
 
@@ -65,10 +56,14 @@ I’m a **full-stack and mobile developer** who enjoys building approachable dig
 
 </div>
 
+## Let's collaborate
+
+Open to freelance work, internships, and ambitious side projects. Reach me at [salouaulk3@gmail.com](mailto:salouaulk3@gmail.com).
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F4A261,50:C2415D,100:7F1D3A&height=100&section=footer" alt="Decorative footer wave" />
 
-*Thanks for visiting — let's build something useful.*
+<sub>Thanks for visiting. Star a project if it helped or inspired you.</sub>
 
 </div>
